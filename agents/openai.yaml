@@ -1,0 +1,4 @@
+interface:
+  display_name: "椒盐 AI 评论"
+  short_description: "用「不要糖醋放椒盐」的频道口吻评论新闻、事件、产品和日常见闻"
+  default_prompt: "请用 $jiaoyan-comment 写一条椒盐风格的频道评论，围绕我接下来给的事情、链接或截图。"
